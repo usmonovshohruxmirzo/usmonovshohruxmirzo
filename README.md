@@ -19,11 +19,11 @@
 
 | Project                                                                         | Description                                                                                           | Technologies                          |
 | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| [**NitroVim**](https://github.com/NitroVim?utm_source=chatgpt.com)              | Custom Neovim distribution focused on speed, productivity, and a modern development workflow.         | Lua, Neovim                           |
-| [**Nitro OS**](https://github.com/Nitro-OS?utm_source=chatgpt.com)              | Custom Arch Linux-based operating system with a customized desktop environment and developer tooling. | Arch Linux, Hyprland, Lua, Bash, Rust |
-| [**NitroHTTP**](https://github.com/NitroBrain/NitroHttp?utm_source=chatgpt.com) | Lightweight HTTP client for making HTTP requests and working with web APIs.                           | C#, HTTP, Networking                  |
-| [**NitroUI**](https://github.com/NitroBrain?utm_source=chatgpt.com)             | React component library featuring reusable, customizable UI components built with Tailwind CSS.       | React, TypeScript, Tailwind CSS       |
-| [**NitroBrain Labs**](https://github.com/NitroBrainLabs?utm_source=chatgpt.com) | LMS for learning multiple technologies through documentation, NitroCode tasks, and quizzes.           | Next.js, TypeScript                   |
+| [**NitroVim**](https://github.com/NitroVim)              | Custom Neovim distribution focused on speed, productivity, and a modern development workflow.         | Lua, Neovim                           |
+| [**Nitro OS**](https://github.com/Nitro-OS)              | Custom Arch Linux-based operating system with a customized desktop environment and developer tooling. | Arch Linux, Hyprland, Lua, Bash, Rust |
+| [**NitroHTTP**](https://github.com/NitroBrain/NitroHttp) | Lightweight HTTP client for making HTTP requests and working with web APIs.                           | C#, HTTP, Networking                  |
+| [**NitroUI**](https://github.com/NitroBrain)             | React component library featuring reusable, customizable UI components built with Tailwind CSS.       | React, TypeScript, Tailwind CSS       |
+| [**NitroBrain Labs**](https://github.com/NitroBrainLabs) | LMS for learning multiple technologies through documentation, NitroCode tasks, and quizzes.           | Next.js, TypeScript                   |
 
 ## Technical Skills
 
